@@ -1,0 +1,58 @@
+{
+  "265947": [
+    {
+      "item_id": 5016,
+      "item_name": "Egg",
+      "quantity": 12,
+      "unit": "pcs"
+    },
+    {
+      "item_id": 5005,
+      "item_name": "Tomato",
+      "quantity": 940.0,
+      "unit": "g"
+    },
+    {
+      "item_id": 5002,
+      "item_name": "Beef Patty",
+      "quantity": 7.0,
+      "unit": "pieces"
+    },
+    {
+      "item_id": 5003,
+      "item_name": "Cheese Slice",
+      "quantity": 11.0,
+      "unit": "slice"
+    },
+    {
+      "item_id": 5006,
+      "item_name": "Chicken Patty",
+      "quantity": 4.0,
+      "unit": "units"
+    },
+    {
+      "item_id": 5001,
+      "item_name": "Burger Bun",
+      "quantity": 16.0,
+      "unit": "units"
+    },
+    {
+      "item_id": 5004,
+      "item_name": "Lettuce",
+      "quantity": 420.0,
+      "unit": "g"
+    },
+    {
+      "item_id": 5013,
+      "item_name": "Sandwich Bread",
+      "quantity": 15,
+      "unit": "loaves"
+    },
+    {
+      "item_id": 5014,
+      "item_name": "Ham",
+      "quantity": 20,
+      "unit": "units"
+    }
+  ]
+}

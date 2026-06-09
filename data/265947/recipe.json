@@ -1,0 +1,260 @@
+[
+  {
+    "menu_item_id": 13907189,
+    "menu_item_name": "Classic Burger",
+    "ingredients": [
+      {
+        "item_id": 5001,
+        "item_name": "Burger Bun",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5002,
+        "item_name": "Beef Patty",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5004,
+        "item_name": "Lettuce",
+        "quantity_required": 20,
+        "unit": "g"
+      },
+      {
+        "item_id": 5005,
+        "item_name": "Tomato",
+        "quantity_required": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907186,
+    "menu_item_name": "Chicken Burger",
+    "ingredients": [
+      {
+        "item_id": 5001,
+        "item_name": "Burger Bun",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5006,
+        "item_name": "Chicken Patty",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5004,
+        "item_name": "Lettuce",
+        "quantity_required": 20,
+        "unit": "g"
+      },
+      {
+        "item_id": 5005,
+        "item_name": "Tomato",
+        "quantity_required": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907187,
+    "menu_item_name": "Vegan Burger",
+    "ingredients": [
+      {
+        "item_id": 5001,
+        "item_name": "Burger Bun",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5008,
+        "item_name": "Vegan Patty",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5005,
+        "item_name": "Tomato",
+        "quantity_required": 15,
+        "unit": "g"
+      },
+      {
+        "item_id": 5004,
+        "item_name": "Lettuce",
+        "quantity_required": 20,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907188,
+    "menu_item_name": "Kids Burger",
+    "ingredients": [
+      {
+        "item_id": 5011,
+        "item_name": "Mini Burger Bun",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5012,
+        "item_name": "Mini Beef Patty",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 1,
+        "unit": "pcs"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907190,
+    "menu_item_name": "Classic Sandwiches",
+    "ingredients": [
+      {
+        "item_id": 5013,
+        "item_name": "Sandwich Bread",
+        "quantity_required": 2,
+        "unit": "slices"
+      },
+      {
+        "item_id": 5014,
+        "item_name": "Ham",
+        "quantity_required": 80,
+        "unit": "g"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 1,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5004,
+        "item_name": "Lettuce",
+        "quantity_required": 15,
+        "unit": "g"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907191,
+    "menu_item_name": "Grilled Sandwiches",
+    "ingredients": [
+      {
+        "item_id": 5013,
+        "item_name": "Sandwich Bread",
+        "quantity_required": 2,
+        "unit": "slices"
+      },
+      {
+        "item_id": 5015,
+        "item_name": "Grilled Chicken",
+        "quantity_required": 100,
+        "unit": "g"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 2,
+        "unit": "pcs"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907192,
+    "menu_item_name": "Breakfast Sandwiches",
+    "ingredients": [
+      {
+        "item_id": 5013,
+        "item_name": "Sandwich Bread",
+        "quantity_required": 2,
+        "unit": "slices"
+      },
+      {
+        "item_id": 5016,
+        "item_name": "Egg",
+        "quantity_required": 2,
+        "unit": "pcs"
+      },
+      {
+        "item_id": 5017,
+        "item_name": "Bacon",
+        "quantity_required": 50,
+        "unit": "g"
+      },
+      {
+        "item_id": 5003,
+        "item_name": "Cheese Slice",
+        "quantity_required": 1,
+        "unit": "pcs"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907196,
+    "menu_item_name": "Juices",
+    "ingredients": [
+      {
+        "item_id": 5023,
+        "item_name": "Orange Juice Mix",
+        "quantity_required": 250,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907197,
+    "menu_item_name": "Whiskey",
+    "ingredients": [
+      {
+        "item_id": 5024,
+        "item_name": "Whiskey Bottle",
+        "quantity_required": 50,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907198,
+    "menu_item_name": "Vodka",
+    "ingredients": [
+      {
+        "item_id": 5025,
+        "item_name": "Vodka Bottle",
+        "quantity_required": 50,
+        "unit": "ml"
+      }
+    ]
+  },
+  {
+    "menu_item_id": 13907199,
+    "menu_item_name": "Rum",
+    "ingredients": [
+      {
+        "item_id": 5026,
+        "item_name": "Rum Bottle",
+        "quantity_required": 50,
+        "unit": "ml"
+      }
+    ]
+  }
+]

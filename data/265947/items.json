@@ -1,0 +1,214 @@
+[
+  {
+    "item_id": 5001,
+    "item_name": "Burger Bun",
+    "unit": "pcs",
+    "reorder_level": 30
+  },
+  {
+    "item_id": 5002,
+    "item_name": "Beef Patty",
+    "unit": "pcs",
+    "reorder_level": 20
+  },
+  {
+    "item_id": 5003,
+    "item_name": "Cheese Slice",
+    "unit": "pcs",
+    "reorder_level": 50
+  },
+  {
+    "item_id": 5004,
+    "item_name": "Lettuce",
+    "unit": "g",
+    "reorder_level": 500
+  },
+  {
+    "item_id": 5005,
+    "item_name": "Tomato",
+    "unit": "g",
+    "reorder_level": 500
+  },
+  {
+    "item_id": 5006,
+    "item_name": "Chicken Patty",
+    "unit": "pcs",
+    "reorder_level": 20
+  },
+  {
+    "item_id": 5008,
+    "item_name": "Vegan Patty",
+    "unit": "pcs",
+    "reorder_level": 20
+  },
+  {
+    "item_id": 5011,
+    "item_name": "Mini Burger Bun",
+    "unit": "pcs",
+    "reorder_level": 20
+  },
+  {
+    "item_id": 5012,
+    "item_name": "Mini Beef Patty",
+    "unit": "pcs",
+    "reorder_level": 20
+  },
+  {
+    "item_id": 5013,
+    "item_name": "Sandwich Bread",
+    "unit": "slices",
+    "reorder_level": 50
+  },
+  {
+    "item_id": 5014,
+    "item_name": "Ham",
+    "unit": "g",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 5015,
+    "item_name": "Grilled Chicken",
+    "unit": "g",
+    "reorder_level": 1500
+  },
+  {
+    "item_id": 5016,
+    "item_name": "Egg",
+    "unit": "pcs",
+    "reorder_level": 30
+  },
+  {
+    "item_id": 5017,
+    "item_name": "Bacon",
+    "unit": "g",
+    "reorder_level": 500
+  },
+  {
+    "item_id": 5023,
+    "item_name": "Orange Juice Mix",
+    "unit": "ml",
+    "reorder_level": 2000
+  },
+  {
+    "item_id": 5024,
+    "item_name": "Whiskey Bottle",
+    "unit": "ml",
+    "reorder_level": 5000
+  },
+  {
+    "item_id": 5025,
+    "item_name": "Vodka Bottle",
+    "unit": "ml",
+    "reorder_level": 5000
+  },
+  {
+    "item_id": 5026,
+    "item_name": "Rum Bottle",
+    "unit": "ml",
+    "reorder_level": 5000
+  },
+  {
+    "item_id": "item_19",
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": "item_20",
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 21,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 22,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 23,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 24,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 25,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 26,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 27,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 28,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 29,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 30,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 31,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 32,
+    "item_name": "Hams",
+    "unit": "g",
+    "quantity": "40",
+    "reorder_level": 1000
+  },
+  {
+    "item_id": 33,
+    "item_name": "Mayo",
+    "unit": "g",
+    "reorder_level": 100
+  }
+]
